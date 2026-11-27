@@ -1,0 +1,61 @@
+date,text,sentiment
+2025-01-01,"Do not buy this, it is a scam and nothing works.",Negative
+2025-01-07,"Terrible quality, it broke after two days.",Negative
+2025-01-13,"Acceptable overall, though not outstanding.",Neutral
+2025-01-19,The staff were kind and the refund was not needed because everything was perfect.,Positive
+2025-01-25,"Superb service, they replaced the item quickly without any fuss.",Positive
+2025-01-31,"Decent quality, although I expected a bit more.",Neutral
+2025-02-06,"Charged me extra fees without telling me, awful experience.",Negative
+2025-02-12,Delivery was quick and the courier was very polite.,Positive
+2025-02-18,Delivery was very late and the package arrived damaged.,Negative
+2025-02-24,"Overpriced and poorly made, I regret buying it.",Negative
+2025-03-02,Very slow delivery and the wrong item arrived.,Negative
+2025-03-08,"Delivery was normal, the product is fine.",Neutral
+2025-03-14,"Not a single problem so far, it is fantastic.",Positive
+2025-03-20,"Never had an issue, the product is durable and well made.",Positive
+2025-03-26,Shipping took three weeks and tracking never updated.,Negative
+2025-04-01,"Comfortable, stylish and great quality. Love it.",Positive
+2025-04-07,Package was lost by the courier and nobody apologised.,Negative
+2025-04-13,Fast delivery and great packaging. Very happy with my purchase.,Positive
+2025-04-19,"Really happy with the performance, it is smooth and fast.",Positive
+2025-04-25,"Not happy at all, the agent hung up on me twice.",Negative
+2025-05-01,"Neither good nor bad, just an ordinary product.",Neutral
+2025-05-07,Customer service was rude and ignored my emails.,Negative
+2025-05-13,"The product is fine for basic use, nothing exciting.",Neutral
+2025-05-19,"The product is as expected, neither impressed nor disappointed.",Neutral
+2025-05-25,The item was defective and the staff did not help at all.,Negative
+2025-05-31,"Received the order, it is what it is.",Neutral
+2025-06-06,"It is okay, nothing special but it does the job.",Neutral
+2025-06-12,It does not work as described and the app keeps crashing.,Negative
+2025-06-18,"Average battery life, the screen is okay.",Neutral
+2025-06-24,"Wonderful product, easy to use and looks amazing.",Positive
+2025-06-30,The screen was scratched on arrival and quality is poor.,Negative
+2025-07-06,Customer service was friendly and solved my problem within minutes.,Positive
+2025-07-12,"Average product, works as described.",Neutral
+2025-07-18,"The battery died within a week, very disappointed.",Negative
+2025-07-24,"Excellent build quality, feels premium and sturdy.",Positive
+2025-07-30,"Service was average, they replied after a day.",Neutral
+2025-08-05,"Support team was helpful and polite, five stars.",Positive
+2025-08-11,"Affordable and reliable, highly recommend to everyone.",Positive
+2025-08-17,"Absolutely love this product, the quality is excellent and it works perfectly.",Positive
+2025-08-23,Arrived earlier than expected and works like a charm.,Positive
+2025-08-29,Moderate quality for a moderate price.,Neutral
+2025-09-04,"Cheap plastic that fell apart, not recommended.",Negative
+2025-09-10,"Mediocre but usable, I might keep it.",Neutral
+2025-09-16,"Fair price and fair quality, I have no strong opinion.",Neutral
+2025-09-22,Support never replied and I still have no refund.,Negative
+2025-09-28,The item arrived on time and is acceptable for the price.,Neutral
+2025-10-04,"It works. Not amazing, not terrible.",Neutral
+2025-10-10,"It does what it says, no complaints and no praise.",Neutral
+2025-10-16,"I am very satisfied, this exceeded my expectations.",Positive
+2025-10-22,Packaging was standard and the item works fine.,Neutral
+2025-10-28,"Brilliant purchase, the price was fair and the quality is top notch.",Positive
+2025-11-03,"Worst purchase ever, the product stopped working.",Negative
+2025-11-09,"Horrible experience, I will never order again.",Negative
+2025-11-15,"Way too expensive for what you get, total waste of money.",Negative
+2025-11-21,"Best purchase this year, works exactly as advertised.",Positive
+2025-11-27,"Great value for the price, I would definitely buy again.",Positive
+2025-12-03,"So-so experience, some good points and some bad points.",Neutral
+2025-12-09,"Not worth the price, the build feels cheap and flimsy.",Negative
+2025-12-15,The battery lasts all day and the screen is gorgeous.,Positive
+2025-12-21,"Support answered my question, nothing more to add.",Neutral

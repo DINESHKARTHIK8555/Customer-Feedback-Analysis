@@ -1,0 +1,33 @@
+{
+  "selected_model": "Multinomial Naive Bayes (Improved)",
+  "selection_metric": "F1_macro (tie-break: Accuracy)",
+  "data_source": "sample_feedback.csv",
+  "is_sample_data": true,
+  "n_reviews_after_cleaning": 60,
+  "n_train": 48,
+  "n_test": 12,
+  "class_counts": {
+    "Negative": 20,
+    "Neutral": 20,
+    "Positive": 20
+  },
+  "labels": [
+    "Negative",
+    "Neutral",
+    "Positive"
+  ],
+  "baseline": {
+    "Accuracy": 0.5833333333333334,
+    "F1_macro": 0.5886243386243386
+  },
+  "best_improved": {
+    "Model": "Multinomial Naive Bayes",
+    "Accuracy": 0.6666666666666666,
+    "F1_macro": 0.6761904761904761
+  },
+  "improvement_F1_macro_points": 8.76,
+  "improvement_accuracy_points": 8.33,
+  "random_seed": 42,
+  "test_size": 0.2,
+  "tuned": true
+}

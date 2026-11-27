@@ -1,0 +1,6 @@
+Model,Variant,Accuracy,Precision_macro,Recall_macro,F1_macro,F1_weighted,Best_params,Train_seconds
+Multinomial Naive Bayes,Improved,0.6666666666666666,0.7222222222222222,0.6666666666666666,0.6761904761904761,0.6761904761904761,"{""clf__alpha"": 0.5, ""clf__fit_prior"": false, ""select__percentile"": 100}",0.01
+Multinomial Naive Bayes,Baseline,0.5833333333333334,0.6055555555555555,0.5833333333333334,0.5886243386243386,0.5886243386243386,{},0.02
+Logistic Regression,Improved,0.5833333333333334,0.6055555555555555,0.5833333333333334,0.5886243386243386,0.5886243386243386,"{""clf__C"": 5, ""select__percentile"": 100}",0.02
+Linear SVM,Improved,0.5833333333333334,0.6055555555555555,0.5833333333333334,0.5886243386243386,0.5886243386243386,"{""clf__C"": 1, ""select__percentile"": 100}",0.02
+Random Forest,Improved,0.5,0.4682539682539682,0.5,0.4487734487734487,0.4487734487734487,"{""clf__max_depth"": null, ""clf__n_estimators"": 100, ""select__percentile"": 100}",0.16
