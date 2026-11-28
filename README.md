@@ -170,3 +170,4 @@ git remote add origin https://github.com/<your-username>/customer-feedback-analy
 git push -u origin main
 ```
 No passwords, API keys or credentials are used or stored. `.gitignore` excludes large data (`data/training_data.csv`), the model file and any `.streamlit/secrets.toml`.
+Project homepage successfully published using GitHub Pages.
